@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пётр I Великий — Главная</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+<div id="wrapper">
+    <header id="top">
+        <h1>Пётр I Великий</h1>
+        <p>Информационный сайт о первом российском императоре и его преобразованиях</p>
+    </header>
+
+    <nav>
+        <a href="index.html" class="active">Главная</a>
+        <a href="biography.html">Биография</a>
+        <a href="reforms.html">Реформы</a>
+        <a href="military.html">Военные походы</a>
+        <a href="spb.html">Санкт-Петербург</a>
+        <a href="articles.html">Статьи и хронология</a>
+    </nav>
+
+    <main>
+        <section class="intro">
+            <h2>Эпоха Петра Первого (1672–1725)</h2>
+            <p>Пётр I Алексеевич — последний царь всея Руси и первый Император Всероссийский. За годы его правления Россия получила выход к Балтийскому морю, создала регулярную армию и военный флот, провела масштабные реформы в государственном управлении, науке и культуре.</p>
+        </section>
+
+        <section>
+            <h2>Основные разделы сайта</h2>
+            <div class="cards">
+                <article class="card">
+                    <h3>Биография Петра I</h3>
+                    <p>Рождение и детство будущего императора, потешные полки, Великое посольство в Европу и становление личности реформатора.</p>
+                    <ul>
+                        <li><b>Годы жизни:</b> 1672–1725</li>
+                        <li><b>Начало правления:</b> 1682 год</li>
+                        <li><b>Титул императора:</b> с 1721 года</li>
+                    </ul>
+                    <img src="images/peter_portrait.jpg" alt="Портрет Петра I в латах">
+                    <a href="biography.html" class="more-link">Перейти в раздел</a>
+                </article>
+
+                <article class="card">
+                    <h3>Реформы и преобразования</h3>
+                    <p>Изменения в управлении государством, создание Сената и коллегий, развитие образования, новый календарь и перемены в быту.</p>
+                    <ul>
+                        <li><b>Управление:</b> Сенат, коллегии, губернии</li>
+                        <li><b>Образование:</b> школы, Академия наук</li>
+                        <li><b>Быт:</b> новый календарь, ассамблеи</li>
+                    </ul>
+                    <img src="images/assembly.jpg" alt="Ассамблея при дворе Петра I">
+                    <a href="reforms.html" class="more-link">Перейти в раздел</a>
+                </article>
+
+                <article class="card">
+                    <h3>Военные походы и флот</h3>
+                    <p>От Азовских походов и создания первого флота до побед в Северной войне — под Полтавой и у мыса Гангут.</p>
+                    <ul>
+                        <li><b>1695–1696:</b> Азовские походы</li>
+                        <li><b>1709:</b> Полтавская битва</li>
+                        <li><b>1714:</b> Гангутское сражение</li>
+                    </ul>
+                    <img src="images/poltava.jpg" alt="Полтавская битва">
+                    <a href="military.html" class="more-link">Перейти в раздел</a>
+                </article>
+
+                <article class="card">
+                    <h3>Санкт-Петербург</h3>
+                    <p>История основания новой столицы на берегах Невы, строительство Петропавловской крепости, Кунсткамеры и символы города.</p>
+                    <ul>
+                        <li><b>Основание:</b> 16 (27) мая 1703 года</li>
+                        <li><b>Статус столицы:</b> с 1712 года</li>
+                        <li><b>Символы:</b> крепость, Кунсткамера, Медный всадник</li>
+                    </ul>
+                    <img src="images/fortress.jpg" alt="Петропавловская крепость в Санкт-Петербурге">
+                    <a href="spb.html" class="more-link">Перейти в раздел</a>
+                </article>
+            </div>
+        </section>
+
+        <section class="media-box" id="botik-3d">
+            <h2>3D-пролёт: ботик Петра I</h2>
+            <p>Небольшой парусный бот, найденный юным Петром в Измайлове, получил название «дедушка русского флота». Ниже можно посмотреть 3D-анимацию ботика:</p>
+            <video id="botikVideo" controls width="560" preload="metadata" poster="images/botik.jpg">
+                <source src="media/render.mp4" type="video/mp4">
+                Ваш браузер не поддерживает элемент video.
+            </video>
+            <div class="media-controls">
+                <button type="button" id="botikPlay">Запустить</button>
+                <button type="button" id="botikPause">Пауза</button>
+                <button type="button" id="botikBack">Назад 15 сек</button>
+                <button type="button" id="botikForward">Вперёд 15 сек</button>
+            </div>
+        </section>
+
+        <aside class="fact-box">
+            <h3>Коротко о Петре I</h3>
+            <ul>
+                <li>Рост Петра I составлял около 2 метров 4 сантиметров.</li>
+                <li>Царь освоил более десяти ремёсел, среди которых корабельное дело, плотницкое и токарное мастерство.</li>
+                <li>По указу Петра I в России появилась первая печатная газета «Ведомости» (1703).</li>
+            </ul>
+        </aside>
+
+        <section class="form-box" id="contact">
+            <h2>Обратная связь</h2>
+            <p id="greeting"></p>
+            <form id="contactForm" action="#contact" method="get">
+                <p>
+                    <label for="userName">Имя:</label><br>
+                    <input type="text" id="userName" name="userName" required>
+                </p>
+                <p>
+                    <label for="userEmail">Email:</label><br>
+                    <input type="email" id="userEmail" name="userEmail" required>
+                </p>
+                <p>
+                    <label for="category">Категория обращения:</label><br>
+                    <select id="category" name="category">
+                        <option value="question">Вопрос по материалам</option>
+                        <option value="review">Отзыв о сайте</option>
+                        <option value="suggestion">Предложение</option>
+                    </select>
+                </p>
+                <p>
+                    <label for="review">Отзыв или сообщение:</label><br>
+                    <textarea id="review" name="review" rows="4" cols="40"></textarea>
+                </p>
+                <button type="submit">Отправить</button>
+                <button type="button" id="btnReset">Очистить сохранённые данные</button>
+            </form>
+            <p id="formDone" style="display: none;"><b>Спасибо! Ваше сообщение успешно отправлено и сохранено.</b></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025–2026 Информационный сайт о Петре I</p>
+        <p>
+            <button type="button" id="btnTime">Узнать текущее время</button>
+            <a href="#top">Наверх</a>
+        </p>
+    </footer>
+</div>
+<script src="js/script.js"></script>
+</body>
+</html>

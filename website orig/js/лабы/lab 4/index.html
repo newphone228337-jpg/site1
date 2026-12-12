@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Лабораторная работа №4</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <p><b>Цель работы:</b> изучение применения данных, операторов, переменных и функций в JS.</p>
+
+    <h2>Задание 1</h2>
+    <p>Переделайте приведенный код так, чтобы в нем использовались операции +=, -=, *=, /=, ++, --. Количество строк кода при этом не должно измениться.</p>
+    <pre id="code1"></pre>
+    <button id="btn1">Запустить задание 1</button>
+
+    <h2>Задание 2</h2>
+    <p>Создайте переменные a и b. Выведите на экран их сумму, разность, произведение и частное.</p>
+    <pre id="code2"></pre>
+    <button id="btn2">Запустить задание 2</button>
+
+    <h2>Задание 3</h2>
+    <p>Создайте переменные str1='Привет, ' и str2='Мир!'. С помощью этих переменных и операции сложения строк выведите на экран фразу 'Привет, Мир!'.</p>
+    <pre id="code3"></pre>
+    <button id="btn3">Запустить задание 3</button>
+
+    <h2>Задание 4</h2>
+    <p>Создайте переменную str и присвойте ей значение 'abcde'. Обращаясь к отдельным символам этой строки выведите в консоль символ 'a', символ 'c', символ 'e'. (Результат смотреть в консоли, F12.)</p>
+    <pre id="code4"></pre>
+    <button id="btn4">Запустить задание 4</button>
+
+    <h2>Задание 5</h2>
+    <p>Запросите у пользователя число с помощью встроенной функции prompt. Если введенное число больше нуля и меньше 5-ти, то выведите 'Верно', иначе выведите 'Неверно'.</p>
+    <pre id="code5"></pre>
+    <button id="btn5">Запустить задание 5</button>
+
+    <h2>Задание 6</h2>
+    <p>Дана строка 'aaa@bbb@ccc'. Замените все @ на '!'.</p>
+    <pre id="code6"></pre>
+    <button id="btn6">Запустить задание 6</button>
+
+    <h2>Задание 7</h2>
+    <p>Дана строка 'я учусь на ИРИТ!'. Найдите количество символов в этой строке.</p>
+    <pre id="code7"></pre>
+    <button id="btn7">Запустить задание 7</button>
+
+    <h2>Задание 8</h2>
+    <p>С помощью двух вложенных циклов нарисуйте пирамидку из цифр от 1 до 9.</p>
+    <pre id="code8"></pre>
+    <button id="btn8">Запустить задание 8</button>
+
+    <h2>Задание 9</h2>
+    <p>У прямоугольного треугольника две стороны n (со значением 3) и m (со значением 4). Найдите гипотенузу k по теореме Пифагора.</p>
+    <pre id="code9"></pre>
+    <button id="btn9">Запустить задание 9</button>
+
+    <h2>Задание 10</h2>
+    <p>С помощью confirm выведите окно с сообщением "Нажмите ОК или Отмена" и двумя кнопками. С помощью alert() выведите название нажатой кнопки.</p>
+    <pre id="code10"></pre>
+    <button id="btn10">Запустить задание 10</button>
+
+    <h2>Задание 11</h2>
+    <p>Окно с запросом "Введите свое имя", затем окно подтверждения "Введенное имя правильное?", затем приветствие "Здравствуйте, введенное_имя". Если нажата «Отмена» — сообщение «Имя введено неправильно».</p>
+    <pre id="code11"></pre>
+    <button id="btn11">Запустить задание 11</button>
+
+    <h2>Задание 12</h2>
+    <p>Запросите у пользователя поочередно 3 числа. Определите наибольшее число и выведите его на экран.</p>
+    <pre id="code12"></pre>
+    <button id="btn12">Запустить задание 12</button>
+
+    <h2>Задание 13</h2>
+    <p>Пользователь вводит через prompt трёхзначное число. Проверить его на четность и найти сумму цифр, если число четное, или произведение цифр, если нечетное. Если число не трёхзначное — показать сообщение об ошибке.</p>
+    <pre id="code13"></pre>
+    <button id="btn13">Запустить задание 13</button>
+
+    <h2>Задание 14</h2>
+    <p>Пользователь вводит значение переменной num (1, 2, 3 или 4). Если 1 — в переменную result записать 'весна', если 2 — 'лето' и так далее. Решить через switch-case.</p>
+    <pre id="code14"></pre>
+    <button id="btn14">Запустить задание 14</button>
+
+    <h2>Задание 15</h2>
+    <p>Пользователь вводит целое число. Вывести число, обратное по порядку цифр (например, 9876 → 6789). Решить через цикл while.</p>
+    <pre id="code15"></pre>
+    <button id="btn15">Запустить задание 15</button>
+
+    <h2>Задание 16</h2>
+    <p>Цикл, который предлагает через prompt ввести число, и так до тех пор, пока посетитель не введёт 0 или не нажмёт Cancel (ESC). После ввода нуля показать количество введённых чисел, их сумму и среднее арифметическое.</p>
+    <pre id="code16"></pre>
+    <button id="btn16">Запустить задание 16</button>
+
+    <h2>Задание 17</h2>
+    <p>Создайте функцию, которая возвращает квадрат числа. Число передается параметром.</p>
+    <pre id="code17"></pre>
+    <button id="btn17">Запустить задание 17</button>
+
+    <h2>Задание 18</h2>
+    <p>Создайте функцию, которая принимает параметром число от 1 до 7, а возвращает день недели на русском языке.</p>
+    <pre id="code18"></pre>
+    <button id="btn18">Запустить задание 18</button>
+
+    <h2>Задание 19</h2>
+    <p>Создайте функцию, рисующую пирамиду из символов x, где количество рядов задается пользователем через prompt.</p>
+    <pre id="code19"></pre>
+    <button id="btn19">Запустить задание 19</button>
+
+    <h2>Задание 20</h2>
+    <p>Создайте анонимную функцию, которая принимает число и проверяет, что оно больше нуля и меньше 10. Если верно — возвращает true, иначе — false.</p>
+    <pre id="code20"></pre>
+    <button id="btn20">Запустить задание 20</button>
+
+    <h2>Задание 21</h2>
+    <p>Создайте стрелочную функцию, которая получает a1, a2, a3, a4, a5, x и находит значение выражения a1*x^4 + a2*x^3 + a3*x^2 + a4*x + a5.</p>
+    <pre id="code21"></pre>
+    <button id="btn21">Запустить задание 21</button>
+
+    <h2>Задание 22</h2>
+    <p>Создайте рекурсивную функцию вычисления чисел Фибоначчи.</p>
+    <pre id="code22"></pre>
+    <button id="btn22">Запустить задание 22</button>
+
+    <h2>Задание 23</h2>
+    <p>Напишите функцию a, которая принимает в качестве аргумента анонимную функцию. Функция a запрашивает у пользователя число, а передаваемая анонимная функция выводит его в консоль. (Результат смотреть в консоли, F12.)</p>
+    <pre id="code23"></pre>
+    <button id="btn23">Запустить задание 23</button>
+
+
+    <script>
+function task1() {
+    let num = 1;
+    num += 12;
+    num -= 14;
+    num *= 5;
+    num /= 7;
+    num++;
+    num--;
+    alert(num);
+}
+
+function task2() {
+    let a = 10;
+    let b = 5;
+    alert(a + b);
+    alert(a - b);
+    alert(a * b);
+    alert(a / b);
+}
+
+function task3() {
+    let str1 = 'Привет, ';
+    let str2 = 'Мир!';
+    alert(str1 + str2);
+}
+
+function task4() {
+    let str = 'abcde';
+    console.log(str[0]);
+    console.log(str[2]);
+    console.log(str[4]);
+}
+
+function task5() {
+    let num = prompt('Введите число');
+    if (num > 0 && num < 5) {
+        alert('Верно');
+    } else {
+        alert('Неверно');
+    }
+}
+
+function task6() {
+    let str = 'aaa@bbb@ccc';
+    str = str.replaceAll('@', '!');
+    alert(str);
+}
+
+function task7() {
+    let str = 'я учусь на ИРИТ!';
+    alert(str.length);
+}
+
+function task8() {
+    let text = '';
+    for (let i = 1; i <= 9; i++) {
+        for (let j = 1; j <= i; j++) {
+            text += i;
+        }
+        text += '\n';
+    }
+    alert(text);
+}
+
+function task9() {
+    let n = 3;
+    let m = 4;
+    let k = Math.sqrt(n * n + m * m);
+    alert(k);
+}
+
+function task10() {
+    let answer = confirm('Нажмите ОК или Отмена');
+    if (answer) {
+        alert('OK');
+    } else {
+        alert('Отмена');
+    }
+}
+
+function task11() {
+    let name = prompt('Введите свое имя');
+    let ok = confirm('Введенное имя правильное?');
+    if (ok) {
+        alert('Здравствуйте, ' + name);
+    } else {
+        alert('Имя введено неправильно');
+    }
+}
+
+function task12() {
+    let a = Number(prompt('Первое число'));
+    let b = Number(prompt('Второе число'));
+    let c = Number(prompt('Третье число'));
+    let max = a;
+    if (b > max) {
+        max = b;
+    }
+    if (c > max) {
+        max = c;
+    }
+    alert(max);
+}
+
+function task13() {
+    let num = Number(prompt('Введите трёхзначное число'));
+    if (num >= 100 && num <= 999) {
+        let a = Math.floor(num / 100);
+        let b = Math.floor(num / 10) % 10;
+        let c = num % 10;
+        if (num % 2 == 0) {
+            alert(a + b + c);
+        } else {
+            alert(a * b * c);
+        }
+    } else {
+        alert('Ошибка: число не трёхзначное');
+    }
+}
+
+function task14() {
+    let num = Number(prompt('Введите число от 1 до 4'));
+    let result;
+    switch (num) {
+        case 1:
+            result = 'весна';
+            break;
+        case 2:
+            result = 'лето';
+            break;
+        case 3:
+            result = 'осень';
+            break;
+        case 4:
+            result = 'зима';
+            break;
+    }
+    alert(result);
+}
+
+function task15() {
+    let num = Number(prompt('Введите целое число'));
+    let result = 0;
+    while (num > 0) {
+        result = result * 10 + num % 10;
+        num = Math.floor(num / 10);
+    }
+    alert(result);
+}
+
+function task16() {
+    let count = 0;
+    let sum = 0;
+    let num = prompt('Введите число');
+    while (num != null && num != 0) {
+        count++;
+        sum += Number(num);
+        num = prompt('Введите число');
+    }
+    alert('Количество: ' + count + ', сумма: ' + sum + ', среднее: ' + sum / count);
+}
+
+function task17() {
+    function square(x) {
+        return x * x;
+    }
+    alert(square(5));
+}
+
+function task18() {
+    function dayOfWeek(n) {
+        if (n == 1) return 'Понедельник';
+        if (n == 2) return 'Вторник';
+        if (n == 3) return 'Среда';
+        if (n == 4) return 'Четверг';
+        if (n == 5) return 'Пятница';
+        if (n == 6) return 'Суббота';
+        if (n == 7) return 'Воскресенье';
+    }
+    alert(dayOfWeek(3));
+}
+
+function task19() {
+    function pyramid(rows) {
+        let text = '';
+        for (let i = 1; i <= rows; i++) {
+            for (let j = 1; j <= i; j++) {
+                text += 'x';
+            }
+            text += '\n';
+        }
+        alert(text);
+    }
+    pyramid(Number(prompt('Сколько рядов?')));
+}
+
+function task20() {
+    let check = function (n) {
+        if (n > 0 && n < 10) {
+            return true;
+        } else {
+            return false;
+        }
+    };
+    alert(check(5));
+}
+
+function task21() {
+    let calc = (a1, a2, a3, a4, a5, x) => a1 * x * x * x * x + a2 * x * x * x + a3 * x * x + a4 * x + a5;
+    alert(calc(1, 2, 3, 4, 5, 2));
+}
+
+function task22() {
+    function fib(n) {
+        if (n <= 1) {
+            return n;
+        }
+        return fib(n - 1) + fib(n - 2);
+    }
+    alert(fib(10));
+}
+
+function task23() {
+    function a(func) {
+        let num = prompt('Введите число');
+        func(num);
+    }
+    a(function (num) {
+        console.log(num);
+    });
+}
+
+document.getElementById('code1').textContent = task1;
+document.getElementById('code2').textContent = task2;
+document.getElementById('code3').textContent = task3;
+document.getElementById('code4').textContent = task4;
+document.getElementById('code5').textContent = task5;
+document.getElementById('code6').textContent = task6;
+document.getElementById('code7').textContent = task7;
+document.getElementById('code8').textContent = task8;
+document.getElementById('code9').textContent = task9;
+document.getElementById('code10').textContent = task10;
+document.getElementById('code11').textContent = task11;
+document.getElementById('code12').textContent = task12;
+document.getElementById('code13').textContent = task13;
+document.getElementById('code14').textContent = task14;
+document.getElementById('code15').textContent = task15;
+document.getElementById('code16').textContent = task16;
+document.getElementById('code17').textContent = task17;
+document.getElementById('code18').textContent = task18;
+document.getElementById('code19').textContent = task19;
+document.getElementById('code20').textContent = task20;
+document.getElementById('code21').textContent = task21;
+document.getElementById('code22').textContent = task22;
+document.getElementById('code23').textContent = task23;
+
+document.getElementById('btn1').onclick = task1;
+document.getElementById('btn2').onclick = task2;
+document.getElementById('btn3').onclick = task3;
+document.getElementById('btn4').onclick = task4;
+document.getElementById('btn5').onclick = task5;
+document.getElementById('btn6').onclick = task6;
+document.getElementById('btn7').onclick = task7;
+document.getElementById('btn8').onclick = task8;
+document.getElementById('btn9').onclick = task9;
+document.getElementById('btn10').onclick = task10;
+document.getElementById('btn11').onclick = task11;
+document.getElementById('btn12').onclick = task12;
+document.getElementById('btn13').onclick = task13;
+document.getElementById('btn14').onclick = task14;
+document.getElementById('btn15').onclick = task15;
+document.getElementById('btn16').onclick = task16;
+document.getElementById('btn17').onclick = task17;
+document.getElementById('btn18').onclick = task18;
+document.getElementById('btn19').onclick = task19;
+document.getElementById('btn20').onclick = task20;
+document.getElementById('btn21').onclick = task21;
+document.getElementById('btn22').onclick = task22;
+document.getElementById('btn23').onclick = task23;
+    </script>
+</body>
+</html>

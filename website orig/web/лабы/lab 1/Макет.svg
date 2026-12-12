@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="650" viewBox="0 0 900 650">
+<rect width="900" height="650" fill="#f2ead8"/>
+<rect x="30" y="25" width="840" height="65" fill="#5a3e1b" rx="8"/>
+<text x="450" y="67" fill="white" font-family="Arial" font-size="30" text-anchor="middle">Пётр I</text>
+<rect x="30" y="105" width="840" height="48" fill="#8b6b3d" rx="5"/>
+<text x="450" y="136" fill="white" font-family="Arial" font-size="18" text-anchor="middle">Главная  |  Биография  |  Преобразования  |  Ссылки</text>
+<rect x="30" y="170" width="840" height="195" fill="white" stroke="#8b6b3d" stroke-width="2" rx="6"/>
+<rect x="55" y="205" width="175" height="125" fill="#e9dfc9" stroke="#71512d" stroke-width="2"/>
+<text x="142" y="270" fill="#5a3e1b" font-family="Arial" font-size="18" text-anchor="middle">Изображение</text>
+<text x="260" y="220" fill="#5a3e1b" font-family="Arial" font-size="24">Биография Петра I</text>
+<line x1="260" y1="240" x2="820" y2="240" stroke="#c9a84c" stroke-width="3"/>
+<text x="260" y="275" fill="#333" font-family="Arial" font-size="16">Текст с краткой информацией о жизни</text>
+<text x="260" y="300" fill="#333" font-family="Arial" font-size="16">и происхождении Петра I.</text>
+<rect x="30" y="385" width="840" height="195" fill="white" stroke="#8b6b3d" stroke-width="2" rx="6"/>
+<rect x="55" y="420" width="175" height="125" fill="#dceaf0" stroke="#71512d" stroke-width="2"/>
+<text x="142" y="485" fill="#26475a" font-family="Arial" font-size="18" text-anchor="middle">Изображение</text>
+<text x="260" y="435" fill="#5a3e1b" font-family="Arial" font-size="24">Преобразования</text>
+<line x1="260" y1="455" x2="820" y2="455" stroke="#c9a84c" stroke-width="3"/>
+<text x="260" y="490" fill="#333" font-family="Arial" font-size="16">Текст о реформах, армии и флоте.</text>
+<text x="260" y="515" fill="#333" font-family="Arial" font-size="16">Внизу страницы расположены аудио и ссылки.</text>
+<rect x="30" y="595" width="840" height="35" fill="#5a3e1b" rx="5"/>
+<text x="450" y="619" fill="white" font-family="Arial" font-size="15" text-anchor="middle">Подвал сайта</text>
+</svg>

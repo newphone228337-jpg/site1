@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="normalize.css">
+    <link rel="stylesheet" href="style.css">
+    <title>Пётр I — CSS</title>
+</head>
+<body>
+<header class="header">
+    <div class="container">
+        <img src="../../images/logo.png" alt="Логотип сайта" width="100" height="46">
+        <div class="burger-menu" onclick="openMenu()">&#9776;</div>
+        <nav id="menu">
+            <a href="../../index.html">Главная сайта</a>
+            <a href="#history">История</a>
+            <a href="#reforms">Реформы</a>
+            <a href="#facts">Факты</a>
+            <a href="../lab 2/index.html">Лабораторная 2</a>
+        </nav>
+    </div>
+</header>
+<main class="container">
+    <section class="block-orange" id="history">
+        <div class="text-orange">
+            <h1>Пётр I и начало преобразований</h1>
+            <p>Пётр I вошёл в историю как правитель, при котором Россия активно развивала армию, флот, промышленность и образование. Его реформы изменили государственное управление и повседневную жизнь страны.</p>
+        </div>
+    </section>
+    <section class="block-blue" id="reforms">
+        <div class="text-blue">
+            <h1>Создание российского флота</h1>
+            <p>Пётр I уделял большое внимание кораблестроению. Во время поездок по Европе он знакомился с работой верфей, а затем развивал судостроение в России. Флот стал важной частью государства.</p>
+        </div>
+        <img class="img-blue" src="../../images/peter_1838.jpg" alt="Пётр I, портрет 1838 года">
+    </section>
+    <div class="columns" id="facts">
+        <section class="column block-indigo">
+            <h1>Армия</h1>
+            <p>При Петре I была создана регулярная армия европейского образца.</p>
+        </section>
+        <section class="column block-purple">
+            <h1>Образование</h1>
+            <p>Открывались школы и учебные заведения для подготовки специалистов.</p>
+        </section>
+        <section class="column block-sky">
+            <h1>Санкт-Петербург</h1>
+            <p>Город был основан в 1703 году и позднее стал столицей России.</p>
+        </section>
+    </div>
+</main>
+<footer class="footer">
+    <div class="footer-container">
+        <p>Лабораторная работа №3 — применение CSS.</p>
+        <a href="../../index.html">Вернуться к списку лабораторных</a>
+    </div>
+</footer>
+<script>
+    function openMenu() {
+        document.getElementById("menu").classList.toggle("open");
+    }
+</script>
+</body>
+</html>

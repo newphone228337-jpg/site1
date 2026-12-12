@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Пётр I — Главная</title>
+<link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+<div id="wrapper">
+<nav id="top" class="site-nav">
+    <a href="../../index.html">Главная сайта</a>
+    <a href="index.html">Главная</a>
+    <a href="table.html">Расписание</a>
+    <a href="#media">Аудио и видео</a>
+    <a href="#contact">Контакты</a>
+    <a href="../lab 1/index.html">Лабораторная 1</a>
+    <a href="../lab 3/index.html">Лабораторная 3</a>
+    <a href="../../js/lab 4/index.html">Лабораторная 4</a>
+    <a href="../../js/lab 5/index.html">Лабораторная 5</a>
+    <a href="../../js/lab 6/index.html">Лабораторная 6</a>
+</nav>
+<header>
+    <h1>Пётр I Великий</h1>
+    <p>Сайт о первом российском императоре</p>
+</header>
+<main>
+<div class="row">
+<article class="half">
+    <h2>Детство и юность</h2>
+    <p>Пётр родился в Москве в 1672 году. С детства он любил военные игры, а ещё интересовался кораблями и разными науками.</p>
+    <img src="../../images/peter_portrait.jpg" alt="Схематичная иллюстрация Петра I" width="180" height="140">
+</article>
+<article class="half half-last">
+    <h2>Великое посольство</h2>
+    <p>В 1697–1698 годах Пётр поехал в Европу. Он изучал корабельное дело и даже работал плотником на верфи.</p>
+    <img src="../../images/peter_1838.jpg" alt="Пётр I, портрет 1838 года" width="180" height="140">
+</article>
+<div class="clear"></div>
+</div>
+<div class="row">
+<section class="quarter left">
+    <h3>Интересный факт</h3>
+    <p>Рост Петра I был около 2 метров 4 сантиметров.</p>
+</section>
+<aside class="quarter right">
+    <h3>Годы жизни</h3>
+    <p>1672–1725</p>
+</aside>
+<div class="clear"></div>
+</div>
+<section id="gallery">
+    <h2>Изображения</h2>
+    <img src="../../images/peter_portrait.jpg" alt="Пётр I" width="180" height="140">
+    <img src="../../images/peter_1838.jpg" alt="Пётр I, портрет 1838 года" width="220" height="140">
+</section>
+<section id="timeline">
+    <h2>Ключевые даты эпохи Петра I</h2>
+    <canvas id="reformChart" aria-label="Ключевые даты эпохи Петра I"></canvas>
+</section>
+<section id="info">
+    <h2>Преобразования Петра I</h2>
+    <p>Пётр I провёл много реформ: он создал регулярную армию и флот, основал Санкт-Петербург и изменил управление страной.</p>
+</section>
+<div id="cards">
+<div class="card"><p><b>Армия.</b> Пётр создал регулярную армию, которая победила шведов под Полтавой в 1709 году.</p></div>
+<div class="card"><p><b>Флот.</b> При Петре в России появился Балтийский флот, а началось всё с маленького ботика.</p></div>
+<div class="card"><p><b>Санкт-Петербург.</b> Город основан в 1703 году и стал новой столицей России.</p></div>
+<div class="card card-last"><p><b>Реформы.</b> Появились Сенат и коллегии, а ещё новый календарь, где год начинался с 1 января.</p></div>
+<div class="clear"></div>
+</div>
+<section id="media">
+    <h2>Аудио и видео</h2>
+    <p>Аудиофайл:</p>
+    <audio controls>
+        <source src="../../media/audio.wav" type="audio/wav">
+        Ваш браузер не поддерживает аудио.
+    </audio>
+    <p>Видеофайл:</p>
+    <video controls width="420" poster="../../images/peter_1838.jpg">
+        <source src="../../media/peter.mp4" type="video/mp4">
+        Ваш браузер не поддерживает видео.
+    </video>
+    <p>3D-анимация:</p>
+    <video controls width="420" preload="metadata">
+        <source src="../../media/render.mp4" type="video/mp4">
+        Ваш браузер не поддерживает видео.
+    </video>
+</section>
+<section id="contact">
+    <h2>Контактная информация</h2>
+    <form action="#contact" method="get">
+        <p><label for="name">Имя:</label><br><input type="text" id="name" name="name" required></p>
+        <p><label for="email">Email:</label><br><input type="email" id="email" name="email" required></p>
+        <p><label for="category">Категория обращения:</label><br>
+            <select id="category" name="category">
+                <option value="question">Вопрос</option>
+                <option value="review">Отзыв</option>
+                <option value="suggestion">Предложение</option>
+            </select>
+        </p>
+        <p><label for="review">Отзыв:</label><br><textarea id="review" name="review" rows="4" cols="40"></textarea></p>
+        <p><label for="topic">Выберите тему:</label><br>
+            <select id="topic" name="topic">
+                <option>Биография</option>
+                <option>Реформы</option>
+                <option>Флот</option>
+            </select>
+        </p>
+        <button type="submit">Отправить</button>
+    </form>
+</section>
+<section id="links">
+    <p>Ссылки: <a href="https://ru.wikipedia.org/wiki/Пётр_I" target="_blank" rel="noopener">Пётр I в Википедии</a></p>
+</section>
+</main>
+<footer>
+    <p>Учебный сайт о Петре I. Лабораторная работа №2.</p>
+    <a href="#top">Наверх</a>
+</footer>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+    const chartArea = document.getElementById("reformChart");
+    if (chartArea && window.Chart) {
+        new Chart(chartArea, {
+            type: "line",
+            data: {
+                labels: ["Азовские походы", "Основание Санкт-Петербурга", "Полтавская битва", "Империя"],
+                datasets: [{
+                    label: "Год",
+                    data: [1696, 1703, 1709, 1721],
+                    borderWidth: 2,
+                    tension: 0.2
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: true,
+                scales: { y: { min: 1690, max: 1725 } }
+            }
+        });
+    }
+</script>
+
+</body>
+</html>

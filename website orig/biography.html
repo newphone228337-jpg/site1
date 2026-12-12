@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Пётр I Великий — Биография</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+<div id="wrapper">
+    <header id="top">
+        <h1>Пётр I Великий</h1>
+        <p>Биография первого российского императора</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Главная</a>
+        <a href="biography.html" class="active">Биография</a>
+        <a href="reforms.html">Реформы</a>
+        <a href="military.html">Военные походы</a>
+        <a href="spb.html">Санкт-Петербург</a>
+        <a href="articles.html">Статьи и хронология</a>
+    </nav>
+
+    <main>
+        <section class="intro">
+            <h2>Жизненный путь Петра I</h2>
+            <p>От любознательного царевича, увлечённого военными играми и парусным делом, до одного из самых известных правителей в мировой истории.</p>
+        </section>
+
+        <article class="content-block">
+            <h3>Детство и юность</h3>
+            <img src="images/peter_portrait.jpg" alt="Портрет Петра I в латах" class="left-img">
+            <p>Пётр родился 30 мая (9 июня) 1672 года в семье царя Алексея Михайловича и царицы Натальи Кирилловны Нарышкиной. После смерти старшего брата Фёдора Алексеевича в 1682 году десятилетний Пётр был провозглашён царём вместе со своим братом Иваном V при регентстве царевны Софьи.</p>
+            <p>Большую часть детства Пётр провёл в подмосковном селе Преображенском. Там он собрал «потешные» полки из сверстников и молодых дворян. Эти военные игры стали школой для будущей регулярной армии, а потешные отряды превратились в Преображенский и Семёновский полки.</p>
+        </article>
+
+        <article class="content-block">
+            <h3>Ботик и интерес к морю</h3>
+            <img src="images/botik.jpg" alt="Ботик Петра I — дедушка русского флота" class="right-img">
+            <p>В 1688 году в селе Измайлове Пётр обнаружил старый английский бот. С помощью голландского мастера Франца Тиммермана судно починили и спустили на воду реки Яузы, а затем на Плещеево озеро в Переславле-Залесском.</p>
+            <p>Увлечение мореплаванием переросло в государственную цель — построить в России собственный военный и торговый флот. Позже этот небольшой бот получил известное название «дедушка русского флота».</p>
+        </article>
+
+        <article class="content-block">
+            <h3>Великое посольство (1697–1698)</h3>
+            <img src="images/peter_1838.jpg" alt="Портрет Петра I работы Поля Делароша, 1838" class="left-img">
+            <p>В 1697 году Пётр I отправился в Европу в составе Великого посольства под именем урядника Петра Михайлова. Главными целями поездки были поиск союзников и знакомство с европейскими технологиями, наукой и судостроением.</p>
+            <p>В Голландии и Англии царь лично работал плотником на верфях, осматривал мануфактуры, госпитали, обсерватории и приглашал иностранных мастеров на службу в Россию. По возвращении на родину начался этап масштабных преобразований.</p>
+            <p><a href="https://ru.wikipedia.org/wiki/%D0%9F%D1%91%D1%82%D1%80_I" target="_blank" class="more-link">Читать подробнее в Википедии</a></p>
+        </article>
+
+        <section class="media-box">
+            <h2>Аудио и видео материалы</h2>
+            <p>Аудиозапись по теме сайта:</p>
+            <audio id="peterAudio" controls>
+                <source src="media/audio.wav" type="audio/wav">
+                Ваш браузер не поддерживает элемент audio.
+            </audio>
+            <div class="media-controls">
+                <button type="button" id="audioPlay">Запустить</button>
+                <button type="button" id="audioPause">Пауза</button>
+                <button type="button" id="audioBack">Назад 15 сек</button>
+                <button type="button" id="audioForward">Вперёд 15 сек</button>
+            </div>
+
+            <p>Видеоролик о Петре I:</p>
+            <video id="peterVideo" controls width="480" poster="images/peter_1838.jpg">
+                <source src="media/peter.mp4" type="video/mp4">
+                Ваш браузер не поддерживает элемент video.
+            </video>
+            <div class="media-controls">
+                <button type="button" id="videoPlay">Запустить</button>
+                <button type="button" id="videoPause">Пауза</button>
+                <button type="button" id="videoBack">Назад 15 сек</button>
+                <button type="button" id="videoForward">Вперёд 15 сек</button>
+            </div>
+
+            <p>3D-пролёт ботика Петра I:</p>
+            <video id="botikVideo" controls width="480" preload="metadata" poster="images/botik.jpg">
+                <source src="media/render.mp4" type="video/mp4">
+                Ваш браузер не поддерживает элемент video.
+            </video>
+            <div class="media-controls">
+                <button type="button" id="botikPlay">Запустить</button>
+                <button type="button" id="botikPause">Пауза</button>
+                <button type="button" id="botikBack">Назад 15 сек</button>
+                <button type="button" id="botikForward">Вперёд 15 сек</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025–2026 Информационный сайт о Петре I</p>
+        <p>
+            <button type="button" id="btnTime">Узнать текущее время</button>
+            <a href="#top">Наверх</a>
+        </p>
+    </footer>
+</div>
+<script src="js/script.js"></script>
+</body>
+</html>

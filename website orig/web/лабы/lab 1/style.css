@@ -1,0 +1,80 @@
+body {
+    background-color: #f2ead8;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: #222222;
+    margin: 0;
+    padding: 0;
+}
+
+#biogaphy {
+    width: 900px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    border: 2px solid #5a3e1b;
+}
+
+.reform {
+    background-color: #5a3e1b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+header p {
+    margin: 5px 0 0 0;
+}
+
+
+nav a:hover {
+    color: #ffd966;
+}
+
+#content {
+    float: left;
+    width: 620px;
+    padding: 15px;
+}
+
+aside {
+    float: right;
+    width: 220px;
+    padding: 10px;
+    margin: 15px;
+    background-color: #f2ead8;
+    border: 1px solid #8b6b3d;
+}
+
+h2 {
+    color: #5a3e1b;
+    border-bottom: 2px solid #8b6b3d;
+}
+
+h3 {
+    color: #8b6b3d;
+}
+
+section {
+    margin-bottom: 20px;
+}
+
+img {
+    border: 3px solid #5a3e1b;
+}
+
+a {
+    color: #7a1f1f;
+}
+
+footer {
+    clear: both;
+    background-color: #5a3e1b;
+    color: white;
+    text-align: center;
+    padding: 10px;
+}
